@@ -1,0 +1,9 @@
+services:
+  gokapi:
+    image: 
+f0rc3/gokapi
+:
+v2.2.4
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
