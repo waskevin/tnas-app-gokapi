@@ -1,6 +1,12 @@
 services:
   gokapi:
-    image: f0rc3/gokapi:v2.2.4
+    image: f0rc3/gokapi:latest-dev
     restart: unless-stopped
+    ports:
+      - "53842:53842"
+    volumes:
+      - ./data:/app/data
+      - ./config:/app/config
     environment:
       TZ: Asia/Shanghai
+      GOKAPI_PORT: "53842"
