@@ -1,6 +1,6 @@
 services:
   gokapi:
-    image: f0rc3/gokapi:latest-dev
+    image: f0rc3/gokapi:v2.2.4
     restart: unless-stopped
     ports:
       - "53842:53842"
